@@ -1,4 +1,4 @@
-# As-salamu alaykum, I'm Abdullah Indhar 👋
+# I'm Abdullah Indhar 👋
 **Software Engineer · AI Developer · Tech Educator**
 
 I am a technologist from Pakistan with over **30 years of hands-on experience in electronics** and **10+ years building modern software**. Having started from circuit-level hardware repair, I now architect cross-platform mobile applications, integrate Large Language Models (LLMs), and build privacy-first web utilities.
